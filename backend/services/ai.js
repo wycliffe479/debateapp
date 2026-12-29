@@ -2,7 +2,7 @@ const dotenv = require('dotenv');
 dotenv.config();
 
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
-const MODEL_NAME = 'gemini-2.5-flash';
+const MODEL_NAME = 'gemini-3.5-flash-lite';
 
 /**
  * Helper to call Gemini REST API.
